@@ -6,6 +6,7 @@
 
 | Seung Jun Lee | Sungmin Park | Damin Kim | Yunju Kim |
 | :---: | :---: | :---: | :---: |
+| 도메인 지식 기반 프로젝트 기획 및 전체 흐름 설계 | 발표 영상 제작 및 현장 시연 지원 | 프로토타입 개발 및 현장 데모 시연 | 작업 흐름 구체화 및 발표 자료 정리 |
 | [LinkedIn ↗](https://www.linkedin.com/in/seung-jun-lee-a42920245/) | [LinkedIn ↗](https://www.linkedin.com/in/sungmin-park-2004a2229/) | [LinkedIn ↗](https://www.linkedin.com/in/damino/) | [LinkedIn ↗](https://www.linkedin.com/in/yunju-k) |
 
 기존 실험실의 장비와 작업자를 AI에 연결하는 Even G2 프로토타입입니다. 작업자는 글래스에서 물체의 위치와 다음 동작을 한 단계씩 확인하며 양손으로 작업할 수 있습니다.
