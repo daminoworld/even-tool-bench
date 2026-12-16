@@ -1,0 +1,9 @@
+from pathlib import Path
+p=Path('main.js');s=p.read_text(encoding='utf-8-sig');a=s.index('function content(');b=s.index('function render()',a);s=s[:a]+'''const checks=[['팁 랙을 찾았나요?','필요한 팁 위치 확인'],['화면을 찾았나요?','조작 버튼 위치 확인'],['플레이트를 찾았나요?','작업할 시료 위치 확인'],['수동 피펫을 찾았나요?','전자 피펫과 구분 확인'],['하단 장비를 찾았나요?','다섯 작업 위치 확인']];
+function content(i,done){return done?'작업 위치 확인 완료  ·  5 / 5':`${i+1} / 5  ${steps[i].title}`;}
+function checkpoint(i,done){return done?'모든 위치를 확인했어요.\\n\\n> 처음부터 다시':`확인할 것\\n\\n□ ${checks[i][0]}\\n□ ${checks[i][1]}`;}
+''' +s[b:];s=s.replace("const b=await bridge.updateImageRawData(new ImageRawDataUpdate({containerID:3,containerName:'photo',imageData:p}));console.log('LAB_STEP_READY',i+1,done,a,b)","const b=await bridge.textContainerUpgrade(new TextContainerUpgrade({containerID:3,containerName:'check',content:checkpoint(i,done)}));await bridge.textContainerUpgrade(new TextContainerUpgrade({containerID:4,containerName:'footer',content:done?'> 처음부터 다시':'> 확인하고 다음     ·     두 번 탭: 이전',textColor:2}));console.log('LAB_STEP_READY',i+1,done,a,b)");a=s.index('const layout=');b=s.index(';let result=',a);s=s[:a]+'''const layout={containerTotalNum:4,textObject:[
+new TextContainerProperty({xPosition:8,yPosition:8,width:560,height:46,borderWidth:0,paddingLength:4,containerID:1,containerName:'guide',content:content(index,completed),textColor:4,isEventCapture:1}),
+new TextContainerProperty({xPosition:272,yPosition:66,width:300,height:158,borderWidth:0,paddingLength:4,containerID:3,containerName:'check',content:checkpoint(index,completed),textColor:4,isEventCapture:0}),
+new TextContainerProperty({xPosition:8,yPosition:242,width:560,height:42,borderWidth:0,paddingLength:4,containerID:4,containerName:'footer',content:'> 확인하고 다음',textColor:2,isEventCapture:0})
+],imageObject:[new ImageContainerProperty({xPosition:8,yPosition:72,width:240,height:144,containerID:2,containerName:'drawing'})]}''' + s[b:];p.write_text(s,encoding='utf-8')

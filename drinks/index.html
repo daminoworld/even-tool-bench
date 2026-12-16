@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pour · 두 가지 주스</title>
+<link rel="stylesheet" href="/style.css">
+<header><strong>POUR <i>✳</i></strong><span id="status">연결 중</span></header>
+<main>
+<section>
+<div id="stage"></div>
+<h1 id="title">음료 가이드</h1>
+<canvas width="560" height="144" id="scene"></canvas>
+<p id="detail"></p>
+<div id="steps"></div>
+<div id="controls">
+<div class="row"><button id="mic">마이크로 질문</button><button id="hint">힌트</button></div>
+<form><input id="question" maxlength="140" placeholder="어느 병부터 따르죠?" aria-label="음료 질문"><button>질문</button></form>
+<small id="message"></small>
+<div class="row"><button id="back">이전</button><button id="next">직접 완료 확인</button><button id="reset">처음부터</button></div>
+</div>
+</section>
+<section id="devices">
+<div id="camera">
+<video muted autoplay playsinline></video>
+<button id="start">카메라 켜기</button>
+<p>왼쪽 음료 · 컵 · 오른쪽 음료 순으로 놓고 폰을 고정하세요. 맥에서 영상을 분석하며 인식이 어렵거나 질문할 때 사진을 OpenAI에 보내요. 한 번만 조금 따르고 안내를 기다리세요.</p>
+<small id="feedback"></small>
+</div>
+<div id="codes" hidden>
+<h2>기기 연결</h2>
+<div class="row"><figure><img alt="카메라 QR"><figcaption>카메라 폰 · 브라우저</figcaption></figure><figure><img alt="글래스 QR"><figcaption>G2 · Even 앱 스캔</figcaption></figure></div>
+<p id="network"></p>
+</div>
+</section>
+</main>
+<script type="module" src="/app.js"></script>
+</html>

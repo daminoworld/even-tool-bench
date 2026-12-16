@@ -1,0 +1,17 @@
+{
+  "name": "even-tool-guide",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5186 --strictPort",
+    "drinks": "node drinks/server.js",
+    "bench": "node bench/server.js",
+    "counter": "node counter/server.js",
+    "device": "node counter/device.js"
+  },
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "^0.0.16",
+    "qrcode": "^1.5.4",
+    "vite": "^8.4.3"
+  }
+}

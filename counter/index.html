@@ -1,0 +1,31 @@
+<!doctype html><html lang="ko">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bench · 커피 작업대</title>
+<link rel="stylesheet" href="/style.css">
+<header><strong>BENCH / 02 × 04</strong><span id="status">연결 중</span></header>
+<main hidden>
+<section>
+<div class="bar"><h1>작업대</h1><small id="speed"></small></div>
+<div class="photo"><img id="desk" hidden alt="보정된 작업대"><div id="overlay"></div><p id="empty">카메라를 연결하거나 사진을 선택하세요.</p></div>
+<div class="row" id="photos"><button data-id="4334">빈 작업대</button><button data-id="4335">사진 4335</button><button data-id="4336">사진 4336</button><button data-id="4340">사진 4340</button><button data-id="4341">사진 4341</button><button data-id="4342">사진 4342</button></div>
+<div class="pair"><img id="hudqr" alt="G2 개발용 QR"><div><b>G2 실기기 연결</b><p><a href="http://127.0.0.1:5202/qr" target="_blank" style="color:#e9f260">전용 QR과 연결 상태 열기</a></p><p>Even 앱 → Even Hub → 개발자 메뉴 → Scan QR</p></div></div>
+<div class="pair"><img id="qr" alt="아이폰 카메라 연결 QR"><div><b>아이폰 카메라 연결</b><p>같은 네트워크에서 QR을 스캔하세요. 검은 손잡이와 네 모서리가 보이도록 위에서 촬영하세요.</p><small id="ip"></small></div></div>
+</section>
+<section>
+<h2>관리자 지시</h2>
+<form><input aria-label="커피 작업 지시" maxlength="140" value="커피사이다 만들기"><button class="primary">지시 보내기</button></form>
+<p id="command"></p><div class="row" id="choices"></div>
+<h2>글래스 화면</h2>
+<div class="hud"><b id="title"></b><canvas width="560" height="144"></canvas><div id="detail"></div><small id="nav"></small></div>
+<div class="row"><button id="back">이전</button><button id="tap" class="primary">집었어요</button><button id="cancel">지시 취소</button></div>
+<p>검은 커피병, 파란 사이다 캔과 흰 종이컵을 구분해요. 용기 내용물과 따르기 완료는 작업자가 확인해요.</p>
+</section>
+</main>
+<article hidden>
+<h1>벤치 카메라</h1><video muted autoplay playsinline></video>
+<button class="primary" id="start">카메라 켜기</button>
+<p>작업대를 가로로 맞추고 네 모서리와 손잡이를 모두 보여 주세요. 다른 앱으로 전환하면 촬영이 멈춰요. 이 화면으로 돌아오면 자동으로 재연결합니다.</p>
+</article>
+<p id="error" role="alert"></p>
+<script type="module" src="/app.js"></script>
+</html>

@@ -1,0 +1,4 @@
+.vision/
+.venv/
+__pycache__/
+*.pt

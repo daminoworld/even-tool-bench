@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lab Guide · Even G2</title>
+<link rel="stylesheet" href="/style.css">
+<header><strong><i></i> LAB GUIDE</strong><span id="status">연결 중</span></header>
+<main>
+<section>
+<div class="bar"><h1>모형 도구 배치</h1><button id="reset">처음부터 ↺</button></div>
+<div class="hud" aria-live="polite">
+<b id="title"></b>
+<canvas width="560" height="144" aria-label="A부터 D행, 1부터 10열까지의 작업대와 도구 확대 그림"></canvas>
+<div id="detail"></div><small id="nav"></small>
+</div>
+<div class="controls"><button id="back">← 이전</button><button id="tap">작업 확인</button></div>
+<ol></ol>
+</section>
+<aside>
+<h2>작업 중 질문</h2>
+<div id="reply" aria-live="polite"></div>
+<form><input maxlength="160" placeholder="예. 왜 병을 먼저 옮겨요?" aria-label="질문"><button>보내기</button></form>
+<button id="mic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5M8 22h8"/></svg> <span>음성으로 질문</span></button>
+<p id="info">맥에서 마이크를 허용한 뒤 한국어로 말하세요.</p>
+<div id="examples"></div>
+</aside>
+</main>
+<script type="module" src="/app.js"></script>
+</html>

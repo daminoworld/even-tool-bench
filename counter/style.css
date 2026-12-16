@@ -1,0 +1,37 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:auto;max-width:1450px;background:#111511;color:#f3f5ec;font:16px/1.55 system-ui;padding:0 5vw 30px;word-break:keep-all}
+header,main,.bar,.row,form,.pair{display:flex;align-items:center;gap:12px}
+header,.bar{justify-content:space-between}
+header{border-bottom:1px solid #424840;padding:22px 0;margin-bottom:32px}
+strong{color:#e9f260;font:900 22px Arial}
+main{gap:4vw;align-items:start}
+section{flex:1;min-width:0}
+h1,h2{font-size:22px;margin:0 0 14px;letter-spacing:-.04em}
+.photo,video{position:relative;overflow:hidden;background:#222a20;width:100%;border-radius:14px}
+.photo{aspect-ratio:500/280;display:grid;place-items:center}
+#desk,#overlay{position:absolute;width:100%;height:100%;inset:0}
+#overlay span{position:absolute;border:1px solid #1734227a;padding:4px;color:#183222;font-weight:700;font-size:14px}
+#overlay .found{background:#d9fb5238;border:2px solid #38671c}
+#overlay b{position:absolute;top:51%;left:50%;transform:translate(-50%,-50%);background:#132412;color:#edff96;border-radius:5px;white-space:nowrap;padding:2px 7px}
+p,small,#status{color:#aabbac;font-size:14px}
+.row,form{gap:8px;margin:13px 0}
+button,input{color:inherit;font:inherit;border:1px solid #485345;border-radius:9px;padding:12px;background:transparent}
+input,.row button{flex:1;min-width:0}
+button{cursor:pointer;font-weight:600}
+button:hover{background:#35482e}
+button.primary,.selected{background:#e9f260;color:#192218}
+button:disabled{opacity:.45;cursor:default}
+.pair{padding-top:16px;margin-top:22px;border-top:1px solid #3b4538;gap:20px}
+#qr,#hudqr{width:32%;border-radius:9px}
+.hud{background:#07140d;padding:18px;border-radius:15px;color:#c2ff88;border:1px solid #324b32;font-size:clamp(15px,1.5vw,23px)}
+canvas{width:100%;display:block;margin:12px 0}
+.hud small{display:block;color:#9abc8e;margin-top:10px}
+#command{min-height:22px}
+#choices{margin-bottom:30px}
+#error{color:#ffc68a}
+#start{width:100%;margin-top:12px}
+video{max-height:54vh}
+@media(max-width:800px){main{display:block}header{margin:0 0 15px;padding:14px 0}button,input{font-size:14px;padding:10px}section{margin-bottom:20px}.pair{margin:15px 0}#overlay span{font-size:12px}body{padding:0 3vw 12px}}
+#photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+#desk{object-fit:contain} #empty{text-align:center;padding:16px}

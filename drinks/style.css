@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+body{margin:auto;padding:0 5vw;color:#142e27;background:#f6f5ed;font:16px/1.55 system-ui;max-width:1420px;word-break:keep-all}
+header,.row,form,main,#steps{display:flex;align-items:center;gap:10px}
+header{justify-content:space-between;border-bottom:1px solid #bcc7ba;padding:20px 0;margin-bottom:5vh}
+strong{font:900 28px/1 Arial;letter-spacing:-1px}
+i{color:#ed6626}
+main{align-items:start;gap:5vw}
+section{flex:1;min-width:0}
+#devices{flex:.8}
+#stage,#status,small{font-size:14px;font-weight:600;color:#406355}
+h1{font-size:clamp(24px,2.8vw,42px);letter-spacing:-.055em;line-height:1.28;margin:10px 0 22px}
+canvas,video{display:block;width:100%;border-radius:14px;background:#102824}
+video{max-height:40vh;margin-bottom:12px}
+video:not(.on){display:none}
+button,input{border:1px solid #b4c2b7;border-radius:10px;font:inherit;padding:12px 15px;color:inherit;background:transparent}
+button{cursor:pointer;font-weight:650}
+button:disabled{opacity:.45}
+#start,#mic,form button{background:#174e40;color:white;border:0}
+#start{width:100%}
+input,.row button,figure,#steps span{flex:1;min-width:0}
+figure{margin:0;text-align:center;font-size:14px}
+img{width:100%;border-radius:10px}
+form,.row{margin:14px 0}
+#detail{font-size:18px;font-weight:600}
+#steps{margin:22px 0}
+#steps span{border-top:4px solid #d3d9ce;padding-top:7px;color:#617669}
+#steps .active{border-color:#e3682b;color:#9b3f13;font-weight:bold}
+#steps .done{border-color:#19715b}
+#devices p{color:#52665f;font-size:14px}
+#codes{border-top:1px solid #c2cec5;margin-top:24px}
+@media(max-width:800px){main{display:block}header{margin-bottom:22px}#devices{margin:18px 0}button{font-size:14px;padding:11px 7px}#detail{font-size:16px}#next{flex:2}}
