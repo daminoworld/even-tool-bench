@@ -55,27 +55,27 @@ PowerPoint에서 슬라이드 쇼를 실행하면 7쪽의 14초 HUD 시연 영�
 
 ## 해커톤 현장 데모
 
-현장에서는 책상에 2×4 좌표를 표시하고 커피병과 종이컵을 놓아 모의 작업대로 사용했습니다.
+현장에서 책상을 2×4 작업대로 나누고 커피병과 종이컵을 배치했습니다. 왼쪽 사진을 다시 입력했을 때 G2 시뮬레이터에 표시된 인식 결과가 오른쪽 화면입니다.
 
-| 위에서 촬영한 작업대 | 커피병 위치를 옮겨 촬영한 작업대 |
+| 현장 작업대 사진 | G2 시뮬레이터의 인식 결과 |
 | --- | --- |
-| <img src="docs/images/hackathon-bench-overhead.jpg" width="400" alt="해커톤 현장 2×4 작업대의 커피병과 종이컵 두 개를 위에서 촬영한 사진"> | <img src="docs/images/hackathon-bench-angle.jpg" width="225" alt="커피병의 위치를 바꾼 해커톤 현장 작업대"> |
+| <a href="docs/images/hackathon-bench-overhead.jpg"><img src="docs/images/hackathon-bench-overhead.jpg" width="400" alt="위에서 촬영한 2×4 작업대와 커피병 한 개, 종이컵 두 개"></a> | <a href="docs/images/hackathon-hud-locations.png"><img src="docs/images/hackathon-hud-locations.png" width="400" alt="A3 커피병과 A1·B2 종이컵을 표시한 G2 시뮬레이터 화면"></a> |
+| 커피병 1개와 종이컵 2개 | 커피병 **A3** · 종이컵 **A1**, **B2** |
 
-### G2 시뮬레이터 안내 화면
+### 작업 안내
 
-왼쪽 현장 사진을 시뮬레이터에 다시 입력해 캡처한 화면입니다. 인식된 위치를 확인한 뒤, 작업자가 탭하면 집기 안내에서 따르기 안내로 넘어갑니다.
+작업자가 커피병을 집었다고 탭으로 확인하면 B2 컵에 따르라는 안내가 표시됩니다.
 
-**1. 물체 위치 확인** · 커피병 A3, 종이컵 A1·B2
+| 1. A3 커피병 집기 | 2. B2 컵에 따르기 |
+| --- | --- |
+| <a href="docs/images/hackathon-hud-pick.png"><img src="docs/images/hackathon-hud-pick.png" width="400" alt="A3 칸을 강조해 커피병을 집도록 안내하는 화면"></a> | <a href="docs/images/hackathon-hud-pour.png"><img src="docs/images/hackathon-hud-pour.png" width="400" alt="B2 칸을 강조해 컵에 커피를 따르도록 안내하는 화면"></a> |
 
-![2×4 좌표 위에 인식된 커피병과 종이컵을 표시한 G2 시뮬레이터 화면](docs/images/hackathon-hud-locations.png)
+<details>
+<summary>커피병 위치를 바꾼 현장 사진</summary>
 
-**2. A3에서 커피병 집기**
+<img src="docs/images/hackathon-bench-angle.jpg" width="300" alt="커피병을 다른 칸에 놓은 해커톤 현장 작업대 사진">
 
-![A3 칸을 강조하고 B2 컵으로 이동을 안내하는 G2 시뮬레이터 화면](docs/images/hackathon-hud-pick.png)
-
-**3. B2 컵에 따르기**
-
-![B2 컵을 강조하고 커피를 따르라고 안내하는 G2 시뮬레이터 화면](docs/images/hackathon-hud-pour.png)
+</details>
 
 ## 아키텍처
 
