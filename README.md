@@ -2,6 +2,12 @@
 
 **해커톤** · [Ralphthon Physical with OpenAI @EO BOLD](https://luma.com/nkyjwep2) · 2026년 12월 15일 · 트랙 3 Even Realities G2 Studio
 
+## 팀원
+
+| Seung Jun Lee | Sungmin Park | Damin Kim | Yunju Kim |
+| :---: | :---: | :---: | :---: |
+| [LinkedIn ↗](https://www.linkedin.com/in/seung-jun-lee-a42920245/) | [LinkedIn ↗](https://www.linkedin.com/in/sungmin-park-2004a2229/) | [LinkedIn ↗](https://www.linkedin.com/in/damino/) | [LinkedIn ↗](https://www.linkedin.com/in/yunju-k) |
+
 기존 실험실의 장비와 작업자를 AI에 연결하는 Even G2 프로토타입입니다. 작업자는 글래스에서 물체의 위치와 다음 동작을 한 단계씩 확인하며 양손으로 작업할 수 있습니다.
 
 ## 프로젝트 배경
@@ -128,9 +134,3 @@ Node.js 22에서 `npm ci`를 실행하세요. 카메라 없는 벤치 가이드�
 카메라 데모는 [Python 환경과 모델 설치 안내](counter/README.md)를 먼저 따라 주세요. 관리자 웹에서 아이폰 카메라 QR을 열고, 영상을 연결한 뒤 `B2 컵에 커피사이다 만들기`를 입력합니다. G2 시뮬레이터를 쓸 때는 URL을 `http://127.0.0.1:5200/hud`로 지정합니다.
 
 커피병 집기 → 컵에 커피 따르기 → 사이다 캔 집기 → 컵에 사이다 따르기 순서로 안내합니다. 각 단계는 작업자가 글래스 탭이나 관리자 버튼으로 확인합니다.
-
-## 팀원
-
-| Seung Jun Lee | Sungmin Park | Damin Kim | Yunju Kim |
-| :---: | :---: | :---: | :---: |
-| [LinkedIn ↗](https://www.linkedin.com/in/seung-jun-lee-a42920245/) | [LinkedIn ↗](https://www.linkedin.com/in/sungmin-park-2004a2229/) | [LinkedIn ↗](https://www.linkedin.com/in/damino/) | [LinkedIn ↗](https://www.linkedin.com/in/yunju-k) |
