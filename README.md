@@ -131,9 +131,6 @@ Node.js 22에서 `npm ci`를 실행하세요. 카메라 없는 벤치 가이드�
 
 ## 팀원
 
-| 이름 | 프로필 |
-| --- | --- |
-| Seung Jun Lee | [LinkedIn](https://www.linkedin.com/in/seung-jun-lee-a42920245/) |
-| sungmin park | [LinkedIn](https://www.linkedin.com/in/sungmin-park-2004a2229/) |
-| 담인 김 | [LinkedIn](https://www.linkedin.com/in/damino/) |
-| Yunju Kim | [LinkedIn](https://www.linkedin.com/in/yunju-k) |
+| Seung Jun Lee | Sungmin Park | Damin Kim | Yunju Kim |
+| :---: | :---: | :---: | :---: |
+| [LinkedIn ↗](https://www.linkedin.com/in/seung-jun-lee-a42920245/) | [LinkedIn ↗](https://www.linkedin.com/in/sungmin-park-2004a2229/) | [LinkedIn ↗](https://www.linkedin.com/in/damino/) | [LinkedIn ↗](https://www.linkedin.com/in/yunju-k) |
